@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundWave Music Store</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eef2f6;
+            margin: 0;
+            padding: 0;
+            color: #1e293b;
+        }
+
+        header {
+            background-color: #0284c7;
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+        }
+
+        header h1 {
+            margin: 0 0 8px 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: bold;
+            color: #0f172a;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        .category-banner {
+            background-color: #2563eb;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-bottom: 18px;
+        }
+
+        table.album-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 24px 12px;
+            margin-bottom: 24px;
+        }
+
+        table.album-table td {
+            width: 50%;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        .album-card {
+            display: block;
+            background-color: #ffffff;
+            padding: 14px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .album-card:hover {
+            transform: translateY(-3px);
+            border-color: #2563eb;
+        }
+
+        .album-card img {
+            width: 100%;
+            max-width: 280px;
+            height: 175px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+            margin: 0 auto 12px auto;
+        }
+
+        .album-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #0f172a;
+            display: block;
+            margin-top: 6px;
+        }
+
+        .album-artist {
+            font-size: 13px;
+            color: #475569;
+            margin-top: 4px;
+            display: block;
+        }
+
+        input[type="radio"] {
+            margin-right: 6px;
+            accent-color: #2563eb;
+        }
+
+        footer {
+            background-color: #0284c7;
+            color: #ffffff;
+            text-align: center;
+            padding: 14px;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SoundWave Album Catalog</h1>
+        <p>Select Your Favorite Musical Experience</p>
+    </header>
+
+    <main class="container">
+        <form>
+            <div class="category-banner">Classical &amp; Acoustic</div>
+            <table class="album-table">
+                <tr>
+                    <td>
+                        <label class="album-card">
+                            <img src="images/midnight_violin.svg" alt="Midnight Violin Album Cover">
+                            <input type="radio" name="selected_album" value="Midnight Violin">
+                            <span class="album-title">Album Title: Midnight Violin</span>
+                            <span class="album-artist">Artist: Elena Vance</span>
+                        </label>
+                    </td>
+                    <td>
+                        <label class="album-card">
+                            <img src="images/golden_strings.svg" alt="Golden Acoustic Strings Album Cover">
+                            <input type="radio" name="selected_album" value="Golden Acoustic Strings">
+                            <span class="album-title">Album Title: Golden Acoustic Strings</span>
+                            <span class="album-artist">Artist: Riverwood Trio</span>
+                        </label>
+                    </td>
+                </tr>
+            </table>
+
+            <div class="category-banner">Electronic &amp; Lo-Fi</div>
+            <table class="album-table">
+                <tr>
+                    <td>
+                        <label class="album-card">
+                            <img src="images/neon_horizon.svg" alt="Neon Horizon Album Cover">
+                            <input type="radio" name="selected_album" value="Neon Horizon">
+                            <span class="album-title">Album Title: Neon Horizon</span>
+                            <span class="album-artist">Artist: Synth Pulse</span>
+                        </label>
+                    </td>
+                    <td>
+                        <label class="album-card">
+                            <img src="images/rainy_day_beats.svg" alt="Rainy Day Beats Album Cover">
+                            <input type="radio" name="selected_album" value="Rainy Day Beats">
+                            <span class="album-title">Album Title: Rainy Day Beats</span>
+                            <span class="album-artist">Artist: Lofi Harbor</span>
+                        </label>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2026 SoundWave Records. All rights reserved.
+    </footer>
+
+</body>
+</html>
